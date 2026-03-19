@@ -276,7 +276,7 @@ def ultimo_sorteo():
                 "numeros": resultado["numeros"]
             }).execute()
         except Exception as e:
-            print(f"Error al insertar resultado sorteo {nro_sorteo} modalidad {resultado["titulo"]}: {e}")
+            print(f"Error al insertar resultado sorteo {nro_sorteo} modalidad {resultado['titulo']}: {e}")
 
 
 if __name__ == "__main__":
